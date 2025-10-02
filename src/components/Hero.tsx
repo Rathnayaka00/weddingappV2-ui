@@ -36,8 +36,8 @@ const Hero = () => {
           <p className="italic text-center text-gray-600 mb-4">"Love is not just looking at each other, it's looking in the same direction together"</p>
           <p className="text-center text-gray-600">Your presence means the world to us! We would love for you to share your cherished memories, heartfelt messages, and beautiful moments from our special day.</p>
           <div className="mt-6 flex items-center justify-center gap-8 text-[#b18339]">
-            <div className="inline-flex items-center gap-2"><Camera size={18} /> <span className="text-sm font-medium">Share Photos</span></div>
-            <div className="inline-flex items-center gap-2"><MessageSquare size={18} /> <span className="text-sm font-medium">Leave Messages</span></div>
+            <div className="inline-flex items-center gap-2"><Camera size={18} /> </div>
+            <div className="inline-flex items-center gap-2"><MessageSquare size={18} /> </div>
           </div>
         </div>
 
